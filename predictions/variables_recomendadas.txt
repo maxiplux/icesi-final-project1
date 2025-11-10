@@ -1,0 +1,52 @@
+VARIABLES RECOMENDADAS PARA MODELADO DE PIU
+============================================================
+
+Total de variables: 42
+
+Variables Categóricas:
+----------------------------------------
+  - Basic_Demos-Sex
+  - Basic_Demos-Enroll_Season
+
+Variables Numéricas (Top 40 por score):
+----------------------------------------
+   1. Basic_Demos-Age                          (Score: 0.990)
+   2. Physical-Height                          (Score: 0.962)
+   3. PreInt_EduHx-computerinternet_hoursday   (Score: 0.935)
+   4. Physical-Weight                          (Score: 0.906)
+   5. SDS-SDS_Total_T                          (Score: 0.773)
+   6. SDS-SDS_Total_Raw                        (Score: 0.769)
+   7. Physical-BMI                             (Score: 0.758)
+   8. FGC-FGC_CU                               (Score: 0.682)
+   9. BIA-BIA_BMI                              (Score: 0.636)
+  10. Basic_Demos-Sex                          (Score: 0.634)
+  11. Physical-Systolic_BP                     (Score: 0.634)
+  12. FGC-FGC_PU                               (Score: 0.586)
+  13. BIA-BIA_Frame_num                        (Score: 0.553)
+  14. CGAS-CGAS_Score                          (Score: 0.542)
+  15. Physical-Diastolic_BP                    (Score: 0.521)
+  16. FGC-FGC_TL                               (Score: 0.495)
+  17. enmo_mean_dia                            (Score: 0.490)
+  18. Physical-HeartRate                       (Score: 0.487)
+  19. BIA-BIA_FFMI                             (Score: 0.469)
+  20. enmo_std                                 (Score: 0.461)
+  21. enmo_mean                                (Score: 0.457)
+  22. Physical-Waist_Circumference             (Score: 0.454)
+  23. enmo_mean_semana                         (Score: 0.453)
+  24. BIA-BIA_FMI                              (Score: 0.434)
+  25. enmo_mean_finde                          (Score: 0.424)
+  26. BIA-BIA_LST                              (Score: 0.422)
+  27. FGC-FGC_SRL                              (Score: 0.415)
+  28. BIA-BIA_Activity_Level_num               (Score: 0.412)
+  29. FGC-FGC_SRR                              (Score: 0.398)
+  30. BIA-BIA_SMM                              (Score: 0.394)
+  31. BIA-BIA_ICW                              (Score: 0.394)
+  32. BIA-BIA_DEE                              (Score: 0.392)
+  33. BIA-BIA_TBW                              (Score: 0.382)
+  34. BIA-BIA_Fat                              (Score: 0.381)
+  35. FGC-FGC_GSD                              (Score: 0.378)
+  36. BIA-BIA_BMR                              (Score: 0.374)
+  37. BIA-BIA_FFM                              (Score: 0.374)
+  38. BIA-BIA_ECW                              (Score: 0.372)
+  39. enmo_ratio_noche_dia                     (Score: 0.366)
+  40. BIA-BIA_LDM                              (Score: 0.360)

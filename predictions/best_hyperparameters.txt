@@ -1,0 +1,36 @@
+MEJORES HIPERPARÁMETROS POR MODELO
+================================================================================
+
+XGBoost:
+----------------------------------------
+  classifier__subsample: 0.7
+  classifier__reg_lambda: 1.5
+  classifier__reg_alpha: 0
+  classifier__n_estimators: 300
+  classifier__min_child_weight: 7
+  classifier__max_depth: 5
+  classifier__learning_rate: 0.03
+  classifier__gamma: 0
+  classifier__colsample_bytree: 0.8
+
+  Best QWK Score: 0.4067
+
+Random Forest:
+----------------------------------------
+  classifier__max_depth: 10
+  classifier__max_features: sqrt
+  classifier__min_samples_leaf: 4
+  classifier__min_samples_split: 10
+  classifier__n_estimators: 300
+
+  Best QWK Score: 0.4159
+
+KNN:
+----------------------------------------
+  classifier__metric: manhattan
+  classifier__n_neighbors: 15
+  classifier__p: 1
+  classifier__weights: distance
+
+  Best QWK Score: 0.2555
+

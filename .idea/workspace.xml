@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="c67e2fc6-2ef9-4316-badf-aca8494ce6b5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask2agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/final.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/analisis-del-dominio.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data_dictionary_categorizado.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data_dictionary_categorizado.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/etl/feature_engineering_py.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/etl/test.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/etl/test_features.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/etl/train.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/etl/train_features.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/features-eng.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model_comparison_results.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pdf-docs/EDA_PIU_Proyecto_Maestria_con_Modelado_FIXED (1).html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pdf-docs/EDA_Proyecto_PIU_Maestria_ACTUALIZADO_FORMATTED.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pdf-docs/Segunda-entrega.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/.ipynb_checkpoints/EDA_PIU_Proyecto_Maestria_con_Modelado_FIXED-checkpoint.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/01_distribucion_target_sii.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/02_valores_faltantes.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/03_demograficos_vs_sii.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/04_salud_fisica_vs_sii.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/05_fitness_vs_sii.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/06_composicion_corporal_vs_sii.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/07_actividad_fisica_paq_vs_sii.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/08_sueno_sds_vs_sii.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/09_actigrafia_vs_sii.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/10_correlaciones_top_variables.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/11_ranking_variables.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/12_comparacion_modelos.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/EDA_PIU_Proyecto_Maestria_con_Modelado_FIXED.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/best_hyperparameters.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/data_dictionary_categorizado.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/data_dictionary_categorizado.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/model_comparison_results.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/test_features.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/train_features.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/variable_ranking.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predictions/variables_recomendadas.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/problema_Diseño de Metodología para el Proyecto de Detección de Uso Problemático de Internet (PIU)-2.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_features.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/train_features.csv" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/maxiplux/icesi-final-project1.git",
+    "accountId": "05cc87e5-dbcb-4232-929b-8f55f23f543d"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="35GcTvnENXl9LbiDt7kswNYmkhm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-PY-252.27397.106" />
+        <option value="bundled-python-sdk-4e2b1448bda8-9a97661f3031-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.27397.106" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c67e2fc6-2ef9-4316-badf-aca8494ce6b5" name="Changes" comment="" />
+      <created>1762739859812</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762739859812</updated>
+      <workItem from="1762739860874" duration="321000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
